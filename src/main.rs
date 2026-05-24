@@ -35,7 +35,8 @@ fn main() -> std::io::Result<()> {
                 println!("TNote v0.0.1 author: nucleon(@nucleonit) on GitHub");
             }
             "-h" | "--help" => {
-                println!("{}{}{}{}{}",
+                println!(
+                    "{}{}{}{}{}",
                     "clean          - clears the notes.txt file\n",
                     "list           - view all notes\n",
                     "delete         - deleting the notes.txt\n",
